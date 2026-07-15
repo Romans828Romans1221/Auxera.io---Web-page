@@ -1,0 +1,6 @@
+{
+  "name": "Auxera",
+  "description": "AI Operating System for Disaster Resilience and Infrastructure Intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
